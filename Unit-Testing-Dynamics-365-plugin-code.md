@@ -2,7 +2,7 @@ Unit Testing is crutial in software development which helps you proofing your de
 
 I’m not going to explain step by step how to create a Unit Test project in Visual Studio but focus on some remarkable topics.
 
-In Dynamics 365 plugin development I have been using **Moq **and **Microsoft.VisualStudio.TestTools.UnitTesting** namespaces. Let’s assume you have already created Test project in Visual Studio. Since you’re going to use Moq need to install. Navigate to Nuget Package Manager console and install:
+In Dynamics 365 plugin development I have been using **Moq** and **Microsoft.VisualStudio.TestTools.UnitTesting** namespaces. Let’s assume you have already created Test project in Visual Studio. Since you’re going to use Moq need to install. Navigate to Nuget Package Manager console and install:
 
 `PM> Install-Package Moq`
 
