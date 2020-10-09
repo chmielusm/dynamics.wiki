@@ -15,3 +15,5 @@ Ensure your class is public and decorated properly:
 `[TestClass]`
 
 Implement your TestMethod and setup OrganizationService. Ensure you setup OrganizationService and call your business logic method, i.e: AddContactToMarketingList:
+![](http://blog.chmielus.pl/wp-content/uploads/2019/01/AddContactToMArketingList_Success-300x122.png)
+![](http://blog.chmielus.pl/wp-content/uploads/2019/01/AddListMembers-1024x247.png)
